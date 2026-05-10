@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Biglex Busters Industrial Solutions</title>
+<meta name="description" content="Browse Biglex Busters project portfolio — completed industrial projects across mining, manufacturing, power, construction, oil &amp; gas, and engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .proj-grid-full { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-top: 3rem; }
+  .proj-card-lg { border-radius: 6px; overflow: hidden; position: relative; background: var(--surface-2); transition: transform .3s; }
+  .proj-card-lg:hover { transform: translateY(-5px); }
+  .proj-card-lg img { width: 100%; height: 280px; object-fit: cover; transition: transform .5s ease; display: block; }
+  .proj-card-lg:hover img { transform: scale(1.05); }
+  .proj-card-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(13,13,13,.97) 38%, rgba(13,13,13,.05) 68%);
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 1.75rem;
+  }
+  .proj-card-lg:hover .proj-card-overlay { background: linear-gradient(to top, rgba(13,13,13,.99) 48%, rgba(13,13,13,.15) 72%); }
+  .proj-tag { display: inline-block; font-family: var(--font-d); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--red); margin-bottom: .35rem; }
+  .proj-name { font-family: var(--font-d); font-size: 1.15rem; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; margin-bottom: .3rem; line-height: 1.15; }
+  .proj-info { font-size: 12px; color: var(--gray-light); display: flex; gap: .75rem; align-items: center; }
+  .proj-info span { display: flex; align-items: center; gap: .3rem; }
+  /* Featured project (wide card) */
+  .proj-card-featured { grid-column: span 2; }
+  .proj-card-featured img { height: 380px; }
+  .proj-card-featured .proj-name { font-size: 1.5rem; }
+  /* Filter tabs */
+  .filter-tabs { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 2rem; }
+  .filter-tab { font-family: var(--font-d); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: .5rem 1.1rem; border: 1px solid var(--border); border-radius: 2px; background: none; color: var(--gray-light); cursor: pointer; transition: all .2s; }
+  .filter-tab:hover, .filter-tab.active { border-color: var(--red); color: var(--white); background: rgba(196,32,43,.1); }
+  @media(max-width:768px){
+    .proj-grid-full { grid-template-columns: 1fr 1fr; }
+    .proj-card-featured { grid-column: span 2; }
+    .proj-card-featured img { height: 260px; }
+  }
+  @media(max-width:480px){
+    .proj-grid-full { grid-template-columns: 1fr; }
+    .proj-card-featured { grid-column: span 1; }
+    .proj-card-lg img { height: 220px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Biglex Busters Industrial Solutions" class="nav-logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="menu-overlay" id="menuOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="menu-close" id="menuClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="m-cta">Get a Quote</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero--projects" style="background-image:url('images/hero-projects.jpg')">
+  <div class="page-hero-inner">
+    <div class="breadcrumb reveal"><a href="index.html">Home</a><span class="sep"> / </span><span class="cur">Projects</span></div>
+    <div class="tag reveal d1">Our Work</div>
+    <h1 class="heading heading--xl reveal d2">PROJECT <span>PORTFOLIO</span></h1>
+    <p class="lead reveal d3" style="max-width:520px">From large-scale plant shutdowns to precision fabrication — a showcase of the project types and capabilities Biglex Busters is built to deliver.</p>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div><div class="stat-num">8</div><div class="stat-lbl">Service Areas</div></div>
+    <div><div class="stat-num">9</div><div class="stat-lbl">Provinces Covered</div></div>
+    <div><div class="stat-num">24/7</div><div class="stat-lbl">Emergency Response</div></div>
+    <div><div class="stat-num">100%</div><div class="stat-lbl">Safety Focused</div></div>
+  </div>
+</div>
+
+<!-- PROJECTS GRID -->
+<section class="section section--light">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+      <div>
+        <div class="tag reveal">Project Capabilities</div>
+        <h2 class="heading reveal d1">WHAT WE <span>DELIVER</span></h2>
+      </div>
+      <div class="filter-tabs reveal d1">
+        <button class="filter-tab active">All</button>
+        <button class="filter-tab">Mining</button>
+        <button class="filter-tab">Manufacturing</button>
+        <button class="filter-tab">Oil &amp; Gas</button>
+        <button class="filter-tab">Power</button>
+        <button class="filter-tab">Construction</button>
+        <button class="filter-tab">Transport</button>
+      </div>
+    </div>
+
+    <div class="proj-grid-full">
+      <!-- Featured -->
+      <div class="proj-card-lg proj-card-featured reveal">
+        <img src="images/proj-mining.jpg" alt="Open-cast mining maintenance project North West" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Mining · Featured</div>
+          <div class="proj-name">Open-Cast Mine Full Maintenance Contract</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>North West Province</span>
+            <span>Active Contract</span>
+          </div>
+          <p style="font-size:13px;color:var(--gray-light);margin-top:.6rem;line-height:1.6">Comprehensive PPM and breakdown maintenance program covering conveyors, pumps, crushers, and mobile equipment across a 600-hectare open-cast mining operation.</p>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d1">
+        <img src="images/svc-shutdown.jpg" alt="Petrochemical plant turnaround Mpumalanga" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Oil &amp; Gas</div>
+          <div class="proj-name">Petrochemical Plant Turnaround</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mpumalanga</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d2">
+        <img src="images/svc-fabrication.jpg" alt="Structural steel fabrication Gauteng" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Manufacturing</div>
+          <div class="proj-name">Structural Steel Fabrication &amp; Erection — Phase II</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gauteng</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal">
+        <img src="images/proj-power.jpg" alt="Power station electricity generation facility Limpopo" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Power &amp; Utilities</div>
+          <div class="proj-name">Power Station SHEQ Compliance Programme</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Limpopo</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d1">
+        <img src="images/hero-about.jpg" alt="Large-scale civil construction and engineering Western Cape" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Construction</div>
+          <div class="proj-name">Infrastructure Construction Engineering Support</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Western Cape</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second featured -->
+      <div class="proj-card-lg proj-card-featured reveal d2">
+        <img src="images/svc-shutdown.jpg" alt="Refinery pipework replacement and SHEQ audit" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Oil &amp; Gas · Featured</div>
+          <div class="proj-name">Refinery Pipework Replacement &amp; SHEQ Audit</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>KwaZulu-Natal</span>
+            <span>Completed</span>
+          </div>
+          <p style="font-size:13px;color:var(--gray-light);margin-top:.6rem;line-height:1.6">Full pipework replacement across three process units — including design, fabrication, installation, hydrostatic testing, and post-installation SHEQ audit with zero LTIs recorded.</p>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal">
+        <img src="images/svc-supply.jpg" alt="Industrial equipment supply and procurement" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Supply &amp; Logistics</div>
+          <div class="proj-name">National Spare Parts Supply Programme</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nationwide</span>
+            <span>Active Contract</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d1">
+        <img src="images/proj-conveyor.jpg" alt="Conveyor system engineering and installation Northern Cape" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Engineering</div>
+          <div class="proj-name">Conveyor System Redesign &amp; Installation</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Northern Cape</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d2">
+        <img src="images/svc-maintenance.jpg" alt="Manufacturing plant upgrade and maintenance overhaul Eastern Cape" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Manufacturing</div>
+          <div class="proj-name">Plant Upgrade &amp; Maintenance Overhaul</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Eastern Cape</span>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Transport featured -->
+      <div class="proj-card-lg proj-card-featured reveal">
+        <img src="images/proj-transport-site.jpg" alt="Explosives transport convoy arriving at open-cast mine" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Transport · Featured</div>
+          <div class="proj-name">Explosives Supply Logistics — Open-Cast Mine</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>North West Province</span>
+            <span>Active Contract</span>
+          </div>
+          <p style="font-size:13px;color:var(--gray-light);margin-top:.6rem;line-height:1.6">Regular scheduled Class 1 explosives deliveries to an active open-cast mining operation — SANS 10228 compliant, DMRE-permitted vehicles, full chain-of-custody documentation, zero incidents recorded.</p>
+        </div>
+      </div>
+
+      <div class="proj-card-lg reveal d1">
+        <img src="images/svc-transport.jpg" alt="Heavy industrial haulage truck South Africa" loading="lazy">
+        <div class="proj-card-overlay">
+          <div class="proj-tag">Transport</div>
+          <div class="proj-name">Dedicated Fleet — Mining Contractor</div>
+          <div class="proj-info">
+            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Limpopo</span>
+            <span>Active Contract</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="cta-band-inner">
+    <h2>GOT A PROJECT<br>IN <em>MIND?</em></h2>
+    <a href="contact.html" class="btn btn-white">Let's Discuss It</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-mark" style="width:40px;height:40px;font-size:22px">B</div>
+          <div class="logo-text" style="margin-left:.75rem">
+            <div class="logo-name">BIGLEX <em>BUSTERS</em></div>
+            <div class="logo-sub">Industrial Solutions</div>
+          </div>
+        </a>
+        <p>Delivering reliable industrial solutions across South Africa — built on expertise, safety, and integrity.</p>
+        <div class="socials">
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#maintenance">Plant Maintenance</a></li>
+          <li><a href="services.html#fabrication">Steel Fabrication</a></li>
+          <li><a href="services.html#sheq">SHEQ Compliance</a></li>
+          <li><a href="services.html#shutdown">Shutdown &amp; Turnaround</a></li>
+          <li><a href="services.html#engineering">Engineering Services</a></li>
+          <li><a href="services.html#supply">Equipment &amp; Supply</a></li>
+          <li><a href="services.html#transport">Industrial Transportation</a></li>
+          <li><a href="services.html#explosives">Explosives Transportation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+27000000000">+27 (0) XX XXX XXXX</a></li>
+          <li><a href="mailto:info@biglexbusters.co.za">info@biglexbusters.co.za</a></li>
+          <li><a href="contact.html">[City], South Africa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Biglex Busters Industrial Solutions (Pty) Ltd. All rights reserved.</p>
+      <p>Built by <a href="#">WealthWise Media</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Filter tabs (visual only — no JS filtering needed until real data exists)
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

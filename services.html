@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Biglex Busters Industrial Solutions</title>
+<meta name="description" content="Industrial services from Biglex Busters: plant maintenance, steel fabrication, SHEQ compliance, shutdown management, engineering, and equipment supply.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Services alternating sections */
+  .svc-section { padding: var(--sp) 2rem; }
+  .svc-section:nth-child(odd)  { background: #f4f7fa; }
+  .svc-section:nth-child(even) { background: #ffffff; }
+  .svc-block { max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .svc-section:nth-child(even) .svc-block-img { order: -1; }
+  .svc-block-img { border-radius: 6px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.15); }
+  .svc-block-img img { width: 100%; height: 480px; object-fit: cover; }
+  /* Light text overrides for service sections */
+  .svc-section .heading { color: #111827; }
+  .svc-section .lead { color: #6b7280; }
+  .svc-block-content .svc-features { list-style: none; display: flex; flex-direction: column; gap: .75rem; margin-top: 1.75rem; }
+  .svc-block-content .svc-features li { display: flex; align-items: flex-start; gap: .75rem; font-size: 14px; color: #374151; line-height: 1.65; }
+  .svc-block-content .svc-features li .chk { width: 18px; height: 18px; min-width: 18px; border-radius: 50%; background: rgba(196,32,43,.12); border: 1px solid rgba(196,32,43,.35); display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+  .svc-block-content .svc-features li .chk svg { color: var(--red); }
+  @media(max-width:1024px){
+    .svc-block { grid-template-columns: 1fr; gap: 2.5rem; }
+    .svc-section:nth-child(even) .svc-block-img { order: 0; }
+  }
+  @media(max-width:768px){
+    .svc-section { padding: 3.5rem 1.25rem; }
+    .svc-block-img img { height: 300px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="logo.jpg" alt="Biglex Busters Industrial Solutions" class="nav-logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="menu-overlay" id="menuOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="menu-close" id="menuClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="m-cta">Get a Quote</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero page-hero--services" style="background-image:url('images/hero-services.jpg')">
+  <div class="page-hero-inner">
+    <div class="breadcrumb reveal"><a href="index.html">Home</a><span class="sep"> / </span><span class="cur">Services</span></div>
+    <div class="tag reveal d1">What We Do</div>
+    <h1 class="heading heading--xl reveal d2">OUR <span>SERVICES</span></h1>
+    <p class="lead reveal d3" style="max-width:520px">Eight core service areas — each delivered to the highest technical standard with full SHEQ compliance and accountability.</p>
+  </div>
+</section>
+
+<!-- SERVICE 1: PLANT MAINTENANCE -->
+<section class="svc-section" id="maintenance">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-maintenance.jpg" alt="Industrial plant maintenance and repair" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">01 — Maintenance</div>
+      <h2 class="heading reveal d1">PLANT <span>MAINTENANCE</span></h2>
+      <p class="lead reveal d2" style="max-width:none">We provide comprehensive planned, preventive, and corrective maintenance programs for industrial plants — keeping your machinery and infrastructure operating at peak efficiency and extending asset life.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Planned Preventive Maintenance (PPM) programs</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>24/7 emergency breakdown response</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Condition-based monitoring &amp; predictive maintenance</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Mechanical, electrical, and instrumentation services</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>CMMS integration and maintenance reporting</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Conveyors, pumps, compressors, and rotating equipment</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 2: FABRICATION -->
+<section class="svc-section" id="fabrication">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-fabrication.jpg" alt="Steel fabrication and welding" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">02 — Fabrication</div>
+      <h2 class="heading reveal d1">STEEL FABRICATION <span>&amp; WELDING</span></h2>
+      <p class="lead reveal d2" style="max-width:none">From structural steelwork to pressure vessels and custom pipework, our fabrication division delivers precision-engineered metalwork that meets the toughest industry specifications.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Structural steel fabrication and erection</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Pressure vessel design and manufacture</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Industrial pipework and pipe spooling</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>MIG, TIG, and specialised welding processes</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Shot blasting, surface prep, and industrial painting</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Non-destructive testing (NDT) and weld inspection</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 3: SHEQ -->
+<section class="svc-section" id="sheq">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-sheq.jpg" alt="SHEQ safety compliance and auditing" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">03 — Safety</div>
+      <h2 class="heading reveal d1">SHEQ <span>COMPLIANCE</span></h2>
+      <p class="lead reveal d2" style="max-width:none">Our SAMTRAC-certified SHEQ team implements and maintains the safety and quality systems that protect your workforce, your assets, and your licence to operate.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Risk assessments and hazard identification (HIRA)</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Safety management system implementation (OHS Act)</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Site safety audits and legal compliance inspections</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Incident investigation and reporting</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>PPE supply and safety toolbox talks</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Environmental compliance and waste management plans</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 4: SHUTDOWN -->
+<section class="svc-section" id="shutdown">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-shutdown.jpg" alt="Industrial plant shutdown and turnaround — refinery complex" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">04 — Shutdown</div>
+      <h2 class="heading reveal d1">SHUTDOWN <span>&amp; TURNAROUND</span></h2>
+      <p class="lead reveal d2" style="max-width:none">We manage the full lifecycle of industrial plant shutdowns and turnarounds — from scope definition through to commissioning — ensuring maximum efficiency and minimal lost production time.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Scope of work definition and cost estimation</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Shutdown scheduling and critical path management</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Multi-disciplinary crew mobilisation and management</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Equipment overhauls, inspections, and refurbishment</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Contractor coordination and site management</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Commissioning, handover documentation, and closeout</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 5: ENGINEERING -->
+<section class="svc-section" id="engineering">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-engineering.jpg" alt="Engineering consulting and design" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">05 — Engineering</div>
+      <h2 class="heading reveal d1">ENGINEERING <span>SERVICES</span></h2>
+      <p class="lead reveal d2" style="max-width:none">Our engineering team provides end-to-end technical consulting — from feasibility studies and concept design through to detailed engineering, project management, and commissioning support.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Feasibility studies and technical assessments</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Mechanical and process engineering design</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>CAD drawings, P&amp;IDs, and technical documentation</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Project management and cost control</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Equipment selection, vendor management, and procurement</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Commissioning support and performance testing</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 6: SUPPLY -->
+<section class="svc-section" id="supply">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-supply.jpg" alt="Industrial equipment and spare parts supply" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">06 — Supply</div>
+      <h2 class="heading reveal d1">EQUIPMENT <span>&amp; SUPPLY</span></h2>
+      <p class="lead reveal d2" style="max-width:none">We leverage a strong supplier network to source and deliver the right industrial equipment, machinery, and spare parts — on time and within specification — so your operations never stall waiting for parts.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>OEM and aftermarket spare parts sourcing</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Industrial equipment supply and installation</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Consumables: welding, abrasives, cutting, PPE</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Vendor management and quality vetting</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Logistics coordination and delivery tracking</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Bulk procurement and long-term supply agreements</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 7: TRANSPORT -->
+<section class="svc-section" id="transport">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-transport.jpg" alt="Heavy industrial transport and haulage" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">07 — Transport</div>
+      <h2 class="heading reveal d1">INDUSTRIAL <span>TRANSPORTATION</span></h2>
+      <p class="lead reveal d2" style="max-width:none">Reliable, compliant heavy haulage for industrial and mining operations across South Africa. From single loads to dedicated fleet contracts — we move what keeps your operation running.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Heavy haulage of industrial plant and machinery</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Dedicated fleet contracts for mining and construction clients</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Cross-provincial logistics and route planning</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Bulk material and equipment transport</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Driver compliance, fatigue management, and SHEQ documentation</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Load tracking and real-time delivery reporting</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 8: EXPLOSIVES TRANSPORT -->
+<section class="svc-section" id="explosives">
+  <div class="svc-block">
+    <div class="svc-block-img reveal">
+      <img src="images/svc-explosives.jpg" alt="Licensed Class 1 explosives transport" loading="lazy">
+    </div>
+    <div class="svc-block-content">
+      <div class="tag reveal">08 — Explosives</div>
+      <h2 class="heading reveal d1">EXPLOSIVES <span>TRANSPORTATION</span></h2>
+      <p class="lead reveal d2" style="max-width:none">We are licensed to transport Class 1 explosives to mining and quarrying operations across South Africa — operating in full compliance with SANS 10228, the Explosives Act, and DMRE permit requirements.</p>
+      <ul class="svc-features reveal d2">
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Licensed Class 1 explosives transport (SANS 10228 compliant)</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>DMRE-permitted vehicles with purpose-built magazine bodies</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Approved explosive storage and chain-of-custody documentation</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Certified, trained drivers with explosives handling qualifications</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Emergency response procedures and hazmat incident readiness</li>
+        <li><span class="chk"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Regular supply runs to active mining and quarrying sites nationwide</li>
+      </ul>
+      <div style="margin-top:2rem" class="reveal d3">
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="tag reveal">How We Work</div>
+    <h2 class="heading reveal d1">OUR <span>PROCESS</span></h2>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <h4>Consultation</h4>
+        <p>We engage your team to fully understand your operational challenges, scope, and requirements.</p>
+      </div>
+      <div class="step reveal d1">
+        <div class="step-n">02</div>
+        <h4>Assessment</h4>
+        <p>Our engineers conduct a thorough site assessment and technical feasibility review.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-n">03</div>
+        <h4>Execution</h4>
+        <p>Skilled teams deploy on-site, adhering to strict safety protocols and agreed timelines.</p>
+      </div>
+      <div class="step reveal d3">
+        <div class="step-n">04</div>
+        <h4>Handover</h4>
+        <p>Full documentation, commissioning support, and ongoing maintenance plans delivered.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="cta-band-inner">
+    <h2>READY TO <em>GET STARTED?</em><br>LET'S TALK.</h2>
+    <a href="contact.html" class="btn btn-white">Request a Quote</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-mark" style="width:40px;height:40px;font-size:22px">B</div>
+          <div class="logo-text" style="margin-left:.75rem">
+            <div class="logo-name">BIGLEX <em>BUSTERS</em></div>
+            <div class="logo-sub">Industrial Solutions</div>
+          </div>
+        </a>
+        <p>Delivering reliable industrial solutions across South Africa — built on expertise, safety, and integrity.</p>
+        <div class="socials">
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#maintenance">Plant Maintenance</a></li>
+          <li><a href="#fabrication">Steel Fabrication</a></li>
+          <li><a href="#sheq">SHEQ Compliance</a></li>
+          <li><a href="#shutdown">Shutdown &amp; Turnaround</a></li>
+          <li><a href="#engineering">Engineering Services</a></li>
+          <li><a href="#supply">Equipment &amp; Supply</a></li>
+          <li><a href="#transport">Industrial Transportation</a></li>
+          <li><a href="#explosives">Explosives Transportation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+27000000000">+27 (0) XX XXX XXXX</a></li>
+          <li><a href="mailto:info@biglexbusters.co.za">info@biglexbusters.co.za</a></li>
+          <li><a href="contact.html">[City], South Africa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Biglex Busters Industrial Solutions (Pty) Ltd. All rights reserved.</p>
+      <p>Built by <a href="#">WealthWise Media</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
